@@ -22,10 +22,6 @@ public class Biogerador {
         this.cargaAtual = cargaAtual;
     }
 
-    public void setCargaMaxima(float cargaMaxima){
-        this.cargaMaxima = cargaMaxima;
-    }
-
     //métodos getters
     public float getPotenciaAtual(){
         return this.potenciaAtual;
@@ -40,7 +36,7 @@ public class Biogerador {
     }
 
     void carregar(Biocombustivel b) throws GeradorCheioException {
-        if (this.cargaAtual > this.cargaMaxima){
+        if (this.cargaAtual >= this.cargaMaxima){
             throw new GeradorCheioException("O biogerador já está cheio!");
         }
 

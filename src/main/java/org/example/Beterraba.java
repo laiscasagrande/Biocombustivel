@@ -4,11 +4,11 @@ public class Beterraba extends Biocombustivel{
    float quilogramas;
 
    Beterraba(float quilogramas){
-       this.quilogramas = quilogramas;
+       super(quilogramas);
    }
 
    @Override
     public float processar(){
-       return quilogramas * 3.5;
+       return (float) ((quilogramas * 1.2) + 10000);
    }
 }

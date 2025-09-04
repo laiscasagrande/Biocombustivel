@@ -10,6 +10,9 @@ public class Biocombustivel {
         this.quilogramas = quilogramas;
     }
 
+    public Biocombustivel() {
+    }
+
     public float processar(){
         return n * quilogramas;
     }
