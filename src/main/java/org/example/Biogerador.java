@@ -39,5 +39,25 @@ public class Biogerador {
         return this.cargaMaxima;
     }
 
+    void carregar(Biocombustivel b) throws GeradorCheioException {
+        if (this.cargaAtual > this.cargaMaxima){
+            throw new GeradorCheioException("O biogerador já está cheio!");
+        }
+
+        double energiaProcessada = b.processar();
+
+        double potenciaGerada = energiaProcessada * 2.36;
+
+        potenciaAtual += potenciaGerada;
+
+        cargaAtual ++;
+    }
+
+    public class GeradorCheioException extends Exception{
+        public GeradorCheioException(String mensagem){
+            super(mensagem);
+        }
+    }
+
 
 }
